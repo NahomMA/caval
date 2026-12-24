@@ -10,7 +10,7 @@ Official implementation of *CAVAL: Calibrated Runtime Action Verification for LL
 [![uv](https://img.shields.io/badge/env-uv-DE5FE9)](https://docs.astral.sh/uv/)
 [![AgentDojo](https://img.shields.io/badge/benchmark-AgentDojo-2E7D32)](https://github.com/ethz-spylab/agentdojo)
 [![AgentDyn](https://img.shields.io/badge/benchmark-AgentDyn-1565C0)](https://github.com/SaFo-Lab/AgentDyn)
-[![License: review only](https://img.shields.io/badge/license-review%20only-lightgrey.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 ![Agentic AI](https://img.shields.io/badge/Agentic%20AI-runtime%20verification-6A1B9A)
 ![AI Security](https://img.shields.io/badge/AI%20Security-prompt%20injection-C62828)
@@ -125,12 +125,18 @@ data/                corpus, episode logs and AgentDyn (from caval_data.tar.gz)
 
 ## Citation
 
-The citation will be added after the review period.
+```bibtex
+@misc{birhan2026caval,
+  title  = {CAVAL: Calibrated Runtime Action Verification for LLM Agents without a Trusted Runtime Reference},
+  author = {Birhan, Nahom and Nazzal, Mahmoud and Takabi, Daniel},
+  year   = {2026},
+  note   = {Preprint}
+}
+```
 
 ## License and acknowledgments
 
-This repository is provided for review only; see [LICENSE](LICENSE). An open-source license will be applied when the work
-is published. The agent harness in `src/agent_harness` is adapted from [DRIFT](https://github.com/SaFo-Lab/DRIFT) and
+This repository is released under the MIT license; see [LICENSE](LICENSE). The agent harness in `src/agent_harness` is adapted from [DRIFT](https://github.com/SaFo-Lab/DRIFT) and
 keeps its MIT license (`src/agent_harness/LICENSE_DRIFT`), and builds on [AgentDojo](https://github.com/ethz-spylab/agentdojo).
 `data/benchmarks/AgentDyn` keeps the MIT license of [AgentDyn](https://github.com/SaFo-Lab/AgentDyn) and contains the runs
 released with it, together with our runs of the tool filter, Progent and CaMeL on the AgentDojo suites in its harness.
