@@ -62,8 +62,8 @@ uv sync                          # creates .venv from pyproject.toml and uv.lock
 bash scripts/download_data.sh    # downloads the data archive (237 MB), checks it, and unpacks data/ (about 1.2 GB)
 ```
 
-The data (episode logs, training corpus and the copy of AgentDyn) is attached to the
-[v1.0.0.1 release](https://github.com/NahomMA/caval/releases/tag/v1.0.0.1) as `caval_data.tar.gz`, because it exceeds
+The data (episode logs, training corpus and the copy of AgentDyn) is hosted on Hugging Face as
+[Nahom-M/caval-data](https://huggingface.co/datasets/Nahom-M/caval-data) in the file `caval_data.tar.gz`, because it exceeds
 GitHub's size limit for repository files. The script downloads it from there; downloading it by hand and running
 `tar -xzf caval_data.tar.gz` in the repository root gives the same result.
 
