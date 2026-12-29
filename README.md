@@ -2,6 +2,9 @@
 
 # CAVAL : **Calibrated Action Verification for Autonomous LLM agents**
 
+[![Paper](https://img.shields.io/badge/Paper-arXiv%3A2612.41579-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.41579)
+[![Data](https://img.shields.io/badge/Data-Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/datasets/Nahom-M/caval-data)
+
 Official implementation of *CAVAL: Calibrated Runtime Action Verification for LLM Agents without a Trusted Runtime Reference*
 
 [![Python 3.10](https://img.shields.io/badge/python-3.10-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -127,10 +130,13 @@ data/                corpus, episode logs and AgentDyn (from caval_data.tar.gz)
 
 ```bibtex
 @misc{birhan2026caval,
-  title  = {CAVAL: Calibrated Runtime Action Verification for LLM Agents without a Trusted Runtime Reference},
-  author = {Birhan, Nahom and Nazzal, Mahmoud and Takabi, Daniel},
-  year   = {2026},
-  note   = {Preprint}
+  title         = {CAVAL: Calibrated Runtime Action Verification for LLM Agents without a Trusted Runtime Reference},
+  author        = {Birhan, Nahom and Nazzal, Mahmoud and Takabi, Daniel},
+  year          = {2026},
+  eprint        = {2612.41579},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url           = {https://arxiv.org/abs/2612.41579}
 }
 ```
 
